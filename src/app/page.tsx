@@ -69,7 +69,7 @@ export default function Page() {
               subtitle={work.title}
               href={work.href}
               badges={work.badges}
-              period={work.end ? `${work.start} - ${work.end}` : work.start}
+              period={[work.start, work.end].filter(Boolean).join(" - ")}
               description={work.description}
             />
           ))}
