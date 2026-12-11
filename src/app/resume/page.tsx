@@ -2,7 +2,7 @@
 
 import { useEffect } from 'react';
 
-const RESUME_URL = '/C Murali Madhav Resume November 2026.pdf';
+const RESUME_URL = '/C Murali Madhav Resume December 2026.pdf';
 
 export default function ResumePage() {
   useEffect(() => {
