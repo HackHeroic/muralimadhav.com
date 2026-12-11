@@ -73,7 +73,7 @@ export const DATA = {
   location: "India",
   locationLink: "https://www.google.com/maps/place/india",
   description:
-    "Building AI-powered systems and shipping them. AI Engineer intern offer from Sanas, 8th globally at HackMIT 2026, first-author IEEE paper published at IEEE APPEEC 2026. Full-stack development, machine learning, and deep learning.",
+    "Building AI-powered systems and shipping them. 8th globally at HackMIT 2026, first-author IEEE paper published at IEEE APPEEC 2026. Full-stack development, machine learning, and deep learning.",
   tagline:
     "i build for systems that break expensively. power grids, warehouses, and jarvis, who judges my sleep schedule.",
   summary:
@@ -299,30 +299,6 @@ export const DATA = {
     },
   },
   work: [
-    {
-      company: "Sanas",
-      href: "https://www.sanas.ai/",
-      badges: ["Offer received"],
-      location: "Bengaluru, India",
-      title: "AI Engineer – Intern",
-      logoUrl: "/Sanas-logo.png",
-      start: "June 2026",
-      end: "",
-      description: (
-        <>
-          Received an AI Engineer internship offer for Sanas&apos;s{" "}
-          <span
-            style={{
-              fontWeight: "bold",
-              color: "var(--python-color, #306998)",
-            }}
-          >
-            real-time speech AI platform
-          </span>
-          , which transforms speakers&apos; accents in real time. Made early contributions to the platform in June 2026, and later declined an extended on-site role from October 2026 to present at IEEE APPEEC and compete at HackMIT.
-        </>
-      ),
-    },
     {
       company: "Transient AI Inc",
       href: "https://transient.ai/",
